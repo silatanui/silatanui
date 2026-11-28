@@ -1,40 +1,37 @@
-<img src="./banner.png" alt="Sila Kipng'etich Tanui. Computer Science. Machine learning and software engineering. Nairobi, Kenya." width="100%">
+<img src="./banner.png" alt="Sila Kipng'etich Tanui. Computer Science, Nairobi." width="100%">
 
-I build web systems and study machine learning. The work below is live, and the code is in this account.
+I am a computer science graduate in Nairobi. I hold an MSc in Computer Science from the University of Debrecen, completed in June 2026 with a grade of 4.39/5.00, and a BSc in Computer Science with First Class Honours from Kirinyaga University. I am preparing a doctoral proposal in machine learning and artificial intelligence. I also have an interest in computer graphics and optimisation algorithms.
 
-[tanuisila.dev](https://tanuisila.dev) · [projects](https://tanuisila.dev/projects.php) · [LinkedIn](https://www.linkedin.com/in/tanui-kipngetich-sila/) · [email](mailto:silatanuikipngetich@gmail.com)
+I build web applications and I teach computing. The applications are helpdesks, shops, editors, and tools for a class. The teaching has been in classrooms and labs, taking learners through programming and ICT until the exercise works.
 
-## Selected work
+[Website](https://tanuisila.dev) · [Projects](https://tanuisila.dev/projects.php) · [LinkedIn](https://www.linkedin.com/in/tanui-kipngetich-sila/) · [silatanuikipngetich@gmail.com](mailto:silatanuikipngetich@gmail.com)
 
-| Project | What it is | Look at it |
-| --- | --- | --- |
-| [PlantGrid](https://github.com/silatanui/PlantGrid) | ICT helpdesk and asset tracking. The live site uses simulated plant data. | [plantgrid.tanuisila.dev](https://plantgrid.tanuisila.dev/) |
-| [Octavia](https://github.com/silatanui/octavia) | A manufacturing execution system set in a fictional plastics plant. | [octavia.tanuisila.dev](https://octavia.tanuisila.dev/) |
-| [Flyleaf](https://github.com/silatanui/Flyleaf) | A writing-review tool. Paste or upload text and get a report. | [tanuisila.dev/Flyleaf](https://tanuisila.dev/Flyleaf/) |
-| [Tanui Commerce](https://github.com/silatanui/tanui-commerce) | A Laravel multi-store demo with an AI concierge. | [repository](https://github.com/silatanui/tanui-commerce) |
-| [CV Studio](https://tanuisila.dev/cv_studio/) | A CV editor with assisted drafting and document export. | [tanuisila.dev/cv_studio](https://tanuisila.dev/cv_studio/) |
-| [Quire](https://github.com/silatanui/quire) | A sketch board I use to map a product before I code it. | [tanuisila.dev/quire](https://tanuisila.dev/quire/index.html) |
+## What I have done
 
-I also keep exam workbenches for [CCNA](https://github.com/silatanui/CCNA) and [CCST](https://github.com/silatanui/CCST): quizzes, a timed paper, and a subnetting lab.
+From April 2023 to September 2024 I was an ICT and programming tutor at Infolink College of Technology in Nairobi. I taught programming, walked learners through coding exercises, and maintained the college websites and web applications in PHP, JavaScript, HTML, and CSS.
 
-## Background
+From September 2022 to March 2023 I was an IT technician and lecturer at Lake Institute of Tropical Medicine in Kerugoya. I ran ICT practical sessions and handled first-line support when computers, software, or the network failed for staff and students.
 
-MSc in Computer Science, University of Debrecen, 2024 to 2026. Thesis: AI-driven e-commerce automation with Blazor and .NET. BSc in Computer Science, First Class Honours, Kirinyaga University, 2018 to 2022.
+From October 2025 to February 2026 I worked as a customer success specialist at Transcosmos, on the Fossil Group account in Debrecen. I traced customer, order, repair, and payment cases across SAP ERP, Salesforce Commerce Cloud, Adyen, and Computop, wrote up what I found, and handed unresolved cases to the right team.
 
-I have taught programming and ICT at Infolink College of Technology and Lake Institute of Tropical Medicine, and I have supported live commerce and ERP cases at Transcosmos.
+My MSc thesis is AI-Driven E-Commerce Automation Using the Blazor Web Framework. It places AI-assisted automation inside a C# and .NET web application. In November 2026 I completed a course on machine learning pipelines with Azure ML Studio.
 
-The research focus I am taking into doctoral study is machine learning and artificial intelligence. Computer graphics and optimisation algorithms are secondary interests.
+## Projects
 
-## Tools I actually use
+**[PlantGrid](https://plantgrid.tanuisila.dev/)** is an ICT helpdesk and asset register. It covers support cases, computers and other assets, network devices, servers, and maintenance, with separate access for different roles. The public site uses simulated plant data. It is not a live client deployment. [Source](https://github.com/silatanui/PlantGrid).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**[Octavia](https://octavia.tanuisila.dev/)** is a manufacturing execution system set in a fictional plastics plant. I built it to show production workflows and a view of what is happening on the floor. [Source](https://github.com/silatanui/octavia).
 
-<img src="https://github-readme-stats.vercel.app/api?username=silatanui&show_icons=true&hide_border=true&include_all_commits=true&title_color=d7a15e&icon_color=d7a15e&text_color=c9d4ce&bg_color=10211c" alt="GitHub statistics for silatanui" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=silatanui&layout=compact&hide_border=true&langs_count=6&title_color=d7a15e&text_color=c9d4ce&bg_color=10211c" alt="Languages used most often in public repositories" height="165">
+**[Flyleaf](https://tanuisila.dev/Flyleaf/)** is a writing-review tool. You paste text or upload a file, a check runs, and you download a report. [Source](https://github.com/silatanui/Flyleaf).
+
+**[Tanui Commerce](https://github.com/silatanui/tanui-commerce)** is a Laravel multi-store demonstration with an AI concierge attached to the shop.
+
+**[CV Studio](https://tanuisila.dev/cv_studio/)** is an editor for building a CV, with assisted drafting and export.
+
+**[Quire](https://tanuisila.dev/quire/index.html)** is a sketch board I use to draw a product flow before I write the code. [Source](https://github.com/silatanui/quire).
+
+I also keep practice sites for the networking exams I am studying. [CCNA](https://github.com/silatanui/CCNA) has quizzes, a timed paper, a subnetting lab, and flashcards. [CCST](https://github.com/silatanui/CCST) is the same kind of workbench for the CCST Networking exam, including a device and topology primer.
+
+## How I build
+
+Python, C, C++, C# with .NET and Blazor, JavaScript, TypeScript, PHP with Laravel, and SQL on MySQL. I use Git for the work in this account. On the support side I am used to Windows, Microsoft 365, LAN and Wi-Fi troubleshooting, and Cisco Packet Tracer.
