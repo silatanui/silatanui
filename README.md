@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Sila Kipng'etich Tanui. Computer Science. Machine learning and software engineering. Nairobi, Kenya." width="100%">
+<img src="./banner.png" alt="Sila Kipng'etich Tanui. Computer Science. Machine learning and software engineering. Nairobi, Kenya." width="100%">
 
 I build web systems and study machine learning. The work below is live, and the code is in this account.
 
