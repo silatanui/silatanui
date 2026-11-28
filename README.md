@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Sila Kipng'etich Tanui. Computer Science, Nairobi." width="100%">
+  <img src="./header.png" alt="Sila Kipng'etich Tanui. Computer Science, Nairobi." width="100%">
 </p>
 
 I am a computer science graduate in Nairobi. I hold an MSc in Computer Science from the University of Debrecen, completed in June 2026 with a grade of 4.39/5.00, and a BSc in Computer Science with First Class Honours from Kirinyaga University. I am preparing a doctoral proposal in machine learning and artificial intelligence. I also have an interest in computer graphics and optimisation algorithms.
