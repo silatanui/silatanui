@@ -6,27 +6,6 @@
 
 I am a computer science graduate based in Nairobi. I hold an MSc from the University of Debrecen and a BSc with First Class Honours from Kirinyaga University. My work sits where software engineering, information systems, IT support, and applied machine learning meet. I build web applications, I have taught programming and ICT, and I keep the code for my projects in this account so it can be read.
 
-## Education
-
-| Qualification | Institution | Period |
-| --- | --- | --- |
-| MSc Computer Science, grade 4.39/5.00 | University of Debrecen, Hungary | September 2024 to June 2026 |
-| BSc Computer Science, First Class Honours | Kirinyaga University, Kenya | August 2018 to October 2022 |
-
-The MSc thesis is AI-Driven E-Commerce Automation Using the Blazor Web Framework. It places AI-assisted automation inside a C# and .NET web application.
-
-Certification: Machine Learning Pipelines with Azure ML Studio, November 2026.
-
-## Experience
-
-| Role | Organization | Period |
-| --- | --- | --- |
-| Customer Success Specialist | Transcosmos (Fossil Group), Debrecen | October 2025 to February 2026 |
-| ICT and Programming Tutor | Infolink College of Technology, Nairobi | April 2023 to September 2024 |
-| IT Technician and Lecturer | Lake Institute of Tropical Medicine, Kerugoya | September 2022 to March 2023 |
-
-At Transcosmos I traced customer, order, repair, and payment cases across SAP ERP, Salesforce Commerce Cloud, Adyen, and Computop, and handed unresolved cases to the right team. At Infolink I taught programming and ICT, and I maintained the college websites and web applications in PHP, JavaScript, HTML, and CSS. At Lake Institute I ran ICT practical sessions and gave first-line support to staff and students on hardware, software, and network faults.
-
 ## Professional interests
 
 My main focus is machine learning and artificial intelligence. I am preparing a doctoral proposal in this area, and my thesis and certification both sit within it.
