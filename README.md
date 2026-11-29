@@ -2,9 +2,11 @@
   <img src="./header.png" alt="Sila Kipng'etich Tanui. Computer Science, Nairobi." width="100%">
 </p>
 
-### Computer Science | Software Development | IT Systems | Machine Learning
+### Software Engineer | Systems Development | Network Engineering
 
-I am a computer science graduate based in Nairobi. I hold an MSc from the University of Debrecen and a BSc with First Class Honours from Kirinyaga University. My work sits where software engineering, information systems, IT support, and applied machine learning meet. I build web applications, I have taught programming and ICT, and I keep the code for my projects in this account so it can be read.
+I am a software engineer interested in designing, developing, and improving technology-driven solutions. My interests span software engineering, systems architecture, networking, and data-driven applications.
+
+I enjoy understanding how complex systems work, translating technical challenges into practical solutions, and continuously exploring technologies that improve the way people and organisations operate.
 
 ## Professional interests
 
